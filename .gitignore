@@ -1,4 +1,3 @@
-DESIGN.md
-brand-spec.md
-CONTENT.md
-.claude/settings.local.json
+.DS_Store
+Thumbs.db
+*.log
